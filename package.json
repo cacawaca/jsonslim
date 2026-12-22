@@ -1,0 +1,36 @@
+{
+  "name": "jsonslim",
+  "version": "0.1.0",
+  "description": "Make a large JSON fit into a prompt: its shape, a few real samples, or a lossless compact table.",
+  "type": "module",
+  "bin": {
+    "jsonslim": "bin/jsonslim.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "json",
+    "jsonl",
+    "llm",
+    "prompt",
+    "tokens",
+    "json-schema",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/jsonslim.git"
+  }
+}
